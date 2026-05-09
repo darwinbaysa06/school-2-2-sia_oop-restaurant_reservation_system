@@ -90,6 +90,22 @@ public class App {
             Reservation r = reservations.get(i);
             System.out.println(r.id + "\t" + r.date + "\t" + r.time + "\t\t" + r.name + "\t\t" + r.adults + "\t" + r.children + "\t\t" + r.subtotal);
         }
+
+
+        int totalAdults = 0;
+        int totalChildren = 0;
+        for(Reservation r : reservations){
+            totalAdults += r.adults;
+            totalChildren += r.children;
+        }
+        System.out.println("\nTotal Adults: " + totalAdults);
+        System.out.println("Total Children: " + totalChildren);
+        double totalRevenue = 0;
+        for(Reservation r : reservations){
+            totalRevenue += r.subtotal;
+        }
+        System.out.println("Total Revenue: $" + totalRevenue);
+
         System.out.println("\n....................................................nothing follows....................................................");
         System.out.println("-------------------------------------------------------------------------------------------------------------------------\n");
     }
