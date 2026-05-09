@@ -47,6 +47,10 @@ public class App {
         // Logic to delete a reservation
     }
     public static void generateReport(){
-        // Logic to generate a report
+        System.out.println("------------------------------------------------------------------------------------------------------------------------");
+        System.out.println("\t\t\t\t\t\t\tREPORT  ");
+        System.out.println("#\tName\t\tDate\t\tTime\t\tName\t\tAdults\tChildren\t\tSubtotal");
+        System.out.println("\n....................................................nothing follows....................................................");
+        System.out.println("-------------------------------------------------------------------------------------------------------------------------");
     }
 }
