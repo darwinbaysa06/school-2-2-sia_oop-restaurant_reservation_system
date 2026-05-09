@@ -14,6 +14,6 @@ public class Reservation {
         this.time = time;
         this.adults = adults;
         this.children = children;
-        this.subtotal = adults * 500 + children * 300; 
+        this.subtotal = (adults * 500) + (children * 300); 
     }
 }
