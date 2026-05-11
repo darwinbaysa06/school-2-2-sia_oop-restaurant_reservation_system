@@ -59,11 +59,12 @@ public class App {
         System.out.print("Enter number of children: ");
         int children = Integer.parseInt(scanner.nextLine());
 
-        if (adults < 0 || children < 0) {
-            System.out.println("Number of adults and children cannot be negative. Reservation not created.");
+        if (adults + children == 0) {
+            System.out.println("Number of adults and children cannot be negative or zero. Reservation not created.");
             return reservationIdCounter; 
         }
         reservations.add(new Reservation(reservationIdCounter, name, date, time, adults, children));
+        System.out.println("Reservation created successfully.\n");
         return reservationIdCounter + 1;
     }
     public static void deleteReservation(ArrayList<Reservation> reservations, Scanner scanner){
